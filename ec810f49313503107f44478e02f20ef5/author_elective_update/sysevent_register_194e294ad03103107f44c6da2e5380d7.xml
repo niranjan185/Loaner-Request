@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="DELETE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description>Used to trigger an email to remind  user to pickup their loaner item</description>
+        <event_name>x_cdltd_loaner_r_0.pickup</event_name>
+        <fired_by>Scheduled Script Execution:Loaner Item Pick Up</fired_by>
+        <priority>100</priority>
+        <queue/>
+        <suffix>pickup</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 02:52:12</sys_created_on>
+        <sys_id>194e294ad03103107f44c6da2e5380d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0.pickup</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">ec810f49313503107f44478e02f20ef5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</sys_scope>
+        <sys_update_name>sysevent_register_194e294ad03103107f44c6da2e5380d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 02:52:12</sys_updated_on>
+        <table>x_cdltd_loaner_r_0_loaner_request</table>
+    </sysevent_register>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</application>
+        <file_path/>
+        <instance_id>90c52d85c3310390d0265873e40131ba</instance_id>
+        <instance_name>nowlearning-nlinst04362085-7wg8e-0001</instance_name>
+        <name>sysevent_register_194e294ad03103107f44c6da2e5380d7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register"><sysevent_register action="INSERT_OR_UPDATE"><caller_access/><derived_priority>100</derived_priority><description>Used to trigger an email to remind  user to pickup their loaner item</description><event_name>x_cdltd_loaner_r_0.pickup</event_name><fired_by>Scheduled Script Execution:Loaner Item Pick Up</fired_by><priority>100</priority><queue/><suffix>pickup</suffix><sys_class_name>sysevent_register</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-02 02:52:12</sys_created_on><sys_id>194e294ad03103107f44c6da2e5380d7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_cdltd_loaner_r_0.pickup</sys_name><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">ec810f49313503107f44478e02f20ef5</sys_package><sys_policy/><sys_scope display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</sys_scope><sys_update_name>sysevent_register_194e294ad03103107f44c6da2e5380d7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-02 02:52:12</sys_updated_on><table>x_cdltd_loaner_r_0_loaner_request</table></sysevent_register></record_update>]]></payload>
+        <payload_hash>-1034478565</payload_hash>
+        <record_name>x_cdltd_loaner_r_0.pickup</record_name>
+        <reverted_from/>
+        <source>3f4f411d2cb103107f440423cbda2639</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 02:52:12</sys_created_on>
+        <sys_id>d5877502d07103107f44c6da2e5380d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f20bdbace0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 02:52:12</sys_updated_on>
+        <type>Event Registration</type>
+        <update_guid>11877502aa7103103c84ae49e81589d9</update_guid>
+        <update_guid_history>11877502aa7103103c84ae49e81589d9:-1034478565</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 03:50:30</sys_created_on>
+        <sys_db_object display_value="" name="sysevent_register">sysevent_register</sys_db_object>
+        <sys_id>3b0e4b1a72454112aa5b94c036485344</sys_id>
+        <sys_metadata>194e294ad03103107f44c6da2e5380d7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0.pickup</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">ec810f49313503107f44478e02f20ef5</sys_package>
+        <sys_parent display_value="Loaner Request">445dcb81317503107f44478e02f20e62</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</sys_scope>
+        <sys_scope_delete display_value="">63de46746f014a8cb4edfb4eacb3fcc9</sys_scope_delete>
+        <sys_update_name>sysevent_register_194e294ad03103107f44c6da2e5380d7</sys_update_name>
+        <sys_update_version display_value="sysevent_register_194e294ad03103107f44c6da2e5380d7">d5877502d07103107f44c6da2e5380d9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 03:50:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
