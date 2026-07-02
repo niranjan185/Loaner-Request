@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element audit="true" db_object_id="445dcb81317503107f44478e02f20e62" extends="task" label="Loaner Request" max_length="40" name="x_cdltd_loaner_r_0_loaner_request" type="collection">
         <element label="Other" max_length="40" name="other" type="string"/>
+        <element label="Overdue count" max_length="255" name="overdue_count" type="integer"/>
         <element label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
         <element choice="3" default="sc" label="Depot" max_length="40" name="depot" type="choice">
             <choice>
@@ -14,6 +15,8 @@
             </choice>
         </element>
         <element label="Pick up reminder" max_length="255" name="pick_up_reminder" type="glide_date_time"/>
+        <element label="Return reminder" max_length="255" name="return_reminder" type="glide_date_time"/>
+        <element label="Overdue reminder" max_length="255" name="overdue_reminder" type="glide_date_time"/>
         <element label="Location to be used" max_length="40" name="location_to_be_used" type="string"/>
         <element label="Start date" mandatory="true" max_length="255" name="start_date" type="glide_date_time"/>
         <element choice="3" default="cmdb_ci_computer" label="Item type" max_length="40" name="item_type" type="choice">

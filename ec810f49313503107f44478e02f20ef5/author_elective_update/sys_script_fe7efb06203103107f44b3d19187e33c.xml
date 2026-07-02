@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_cdltd_loaner_r_0_loaner_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Retrieved Credentials</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[
+if (current.item_type == "cmdb_ci_computer") {
+
+var request = new sn_ws.RESTMessageV2();
+request.setEndpoint('https://nowlearning-nlinst04362085-7wg8e-0001.lab.service-now.com/api/now/table/u_password_vault?sysparm_query=u_asset%3D'+ current.cmdb_ci.asset_tag +'&sysparm_fields=u_password&sysparm_limit=1');
+request.setHttpMethod('GET');
+
+//Eg. UserName="admin", Password="admin" for this code sample.
+var user = 'admin';
+var password = 'admin';
+
+request.setBasicAuth(user,password);
+request.setRequestHeader("Accept","application/json");
+
+var response = request.execute();
+gs.info(response.getBody());
+
+var obj = JSON.parse(response.getBody());
+
+var myPass = obj.result[0].u_password;
+
+gs.info('u_password: ' + myPass);
+
+
+}
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 13:00:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fe7efb06203103107f44b3d19187e33c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Retrieved Credentials</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">ec810f49313503107f44478e02f20ef5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</sys_scope>
+        <sys_update_name>sys_script_fe7efb06203103107f44b3d19187e33c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 13:19:47</sys_updated_on>
+        <template/>
+        <when>async_always</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=fe7efb06203103107f44b3d19187e33c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</application>
+        <file_path/>
+        <instance_id>90c52d85c3310390d0265873e40131ba</instance_id>
+        <instance_name>nowlearning-nlinst04362085-7wg8e-0001</instance_name>
+        <name>sys_script_fe7efb06203103107f44b3d19187e33c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_cdltd_loaner_r_0_loaner_request&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Retrieved Credentials&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[
+if (current.item_type == "cmdb_ci_computer") {
+
+var request = new sn_ws.RESTMessageV2();
+request.setEndpoint('https://nowlearning-nlinst04362085-7wg8e-0001.lab.service-now.com/api/now/table/u_password_vault?sysparm_query=u_asset%3D'+ current.cmdb_ci.asset_tag +'&amp;sysparm_fields=u_password&amp;sysparm_limit=1');
+request.setHttpMethod('GET');
+
+//Eg. UserName="admin", Password="admin" for this code sample.
+var user = 'admin';
+var password = 'admin';
+
+request.setBasicAuth(user,password);
+request.setRequestHeader("Accept","application/json");
+
+var response = request.execute();
+gs.info(response.getBody());
+
+var obj = JSON.parse(response.getBody());
+
+var myPass = obj.result[0].u_password;
+
+gs.info('u_password: ' + myPass);
+
+
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-07-02 13:00:52&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fe7efb06203103107f44b3d19187e33c&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Retrieved Credentials&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0"&gt;ec810f49313503107f44478e02f20ef5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Loaner Request"&gt;ec810f49313503107f44478e02f20ef5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_fe7efb06203103107f44b3d19187e33c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-07-02 13:19:47&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;async_always&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=fe7efb06203103107f44b3d19187e33c"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>717993646</payload_hash>
+        <record_name>Retrieved Credentials</record_name>
+        <reverted_from/>
+        <source>3f4f411d2cb103107f440423cbda2639</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 13:19:47</sys_created_on>
+        <sys_id>ca2784da203103107f44b3d19187e365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f22fc4ab20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 13:19:47</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>462784da813103105622c70e87a7d965</update_guid>
+        <update_guid_history>462784da813103105622c70e87a7d965:717993646,b555009a42310310be9843f6d518c67c:-362722591,e6e34c1aa4310310ab9b785b49f23d5b:-2138120764,89d2001acb310310477176382aabbc53:-362722591</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-02 13:22:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>2959c9f7ec2b4104977de7390eef5bf1</sys_id>
+        <sys_metadata>fe7efb06203103107f44b3d19187e33c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Retrieved Credentials</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">ec810f49313503107f44478e02f20ef5</sys_package>
+        <sys_parent display_value="Loaner Request">445dcb81317503107f44478e02f20e62</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">ec810f49313503107f44478e02f20ef5</sys_scope>
+        <sys_scope_delete display_value="">63de46746f014a8cb4edfb4eacb3fcc9</sys_scope_delete>
+        <sys_update_name>sys_script_fe7efb06203103107f44b3d19187e33c</sys_update_name>
+        <sys_update_version display_value="sys_script_fe7efb06203103107f44b3d19187e33c">ca2784da203103107f44b3d19187e365</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-02 13:22:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
